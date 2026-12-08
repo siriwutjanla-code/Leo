@@ -62,15 +62,15 @@
 
 </head>
 <!-- ตั้งรูปพื้นหลังที่นี่ -->
-<body background="##########">
+<body background="./21.PNG">
     <div class="row">
         
         <div class="column" align="right" style="padding-right: 20px;padding-top: 40px;">
             <!-- ใส่ลิงก์ในหน้าเว็บที่นี่ -->
-            <a href="##########"><strong>HOME</strong></a><strong> |
-            ##########
-             ##########
-             ##########
+            <a href="home.php"><strong>HOME</strong></a><strong> |
+            <a href="php1.php">PHP 1 </a> |
+           <a href="php2.php">PHP 2 </a> |
+            <a href="loop.php">LOOP</a> 
             </strong>
         </div>
 		
@@ -78,6 +78,39 @@
 	<hr/>
 	
 <!-- ########## ใส่ CODE PHP และเติม CODE ที่เหลือที่นี่ -->
+ <div class="header">
+        <div class="title"> 
+            <H2>operator4.php (++ และ --)</H2>
+            <!-- ########## ใส่ หัวข้อที่สนใจที่นี่ -->
+        </div>
+    </div>
 
+    <!-- Content -->
+    <div class="content">
+
+        <div class="description">
+            <H2>operator4.php (++ และ --)</H2>
+           <!-- ########## ใส่ หัวเรื่องที่สนใจที่นี่ -->
+
+        </div><H3><pre><code>&lt;?php
+ $a = 100;
+ echo "$a = $a<br>\n";
+ echo "++$a = ".++$a."<br>\n";
+ echo "Print $a again = $a<br><br>\n";
+ $b = 100;
+ echo "$b = $b<br>\n";
+ echo "$b++ = ".$b++."<br>\n";
+ echo "Print $b again = $b<br><br>\n";
+ $c = 100; // --$c
+ $d = 100; // $d--
+?&gt;</code></pre></H3>
+
+        <!-- ########## ใส่ CODE PHP ที่นี่ -->
+
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer"></div>
 </body>
 </html>

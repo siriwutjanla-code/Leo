@@ -34,15 +34,15 @@
 
 </head>
 <!-- ตั้งรูปพื้นหลังที่นี่ -->
-<body background="##########">
+<body background="./20.PNG">
     <div class="row">
         
         <div class="column" align="right" style="padding-right: 20px;padding-top: 40px;">
             <!-- ใส่ลิงก์ในหน้าเว็บที่นี่ -->
-            <a href="##########"><strong>HOME</strong></a><strong> |
-            ##########
-             ##########
-             ##########
+            <a href="home.php"><strong>HOME</strong></a><strong> |
+            <a href="php1.php">PHP 1 </a> |
+           <a href="php2.php">PHP 2 </a> |
+            <a href="loop.php">LOOP</a> 
             </strong>
         </div>
 		
@@ -53,6 +53,41 @@
 <table width="300" align="center">
 <tr>
 <td>
+<?php
+
+    $day = 14;
+    $month = 11;
+    $year = 2550;
+
+    $monthName = "September";
+    $daysInMonth = 30;
+
+    echo "My Birthday is $monthName <br>";
+
+    if ($daysInMonth == 30) {
+
+        for ($i = 30; $i >= 0; $i -= 10) {
+            echo "Countdown $i <br>";
+        }
+
+        echo "Happy Birthday to You !!! <br>";
+        echo "Wish you all the happiness in the world!";
+
+    } elseif ($daysInMonth == 31) {
+
+        for ($i = 31; $i >= 1; $i -= 1) {
+            echo "Countdown $i <br>";
+        }
+
+        echo "May all your dreams come true!";
+
+    } else {
+
+        echo "May your life be colorful!";
+
+    }
+
+?>
 
   <!-- ########## ใส่ CODE PHP ที่นี่ -->
 

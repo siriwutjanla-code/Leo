@@ -69,9 +69,9 @@
         <div class="column" align="right" style="padding-right: 20px;padding-top: 40px;">
             <!-- ใส่ลิงก์ในหน้าเว็บที่นี่ -->
             <a href="home.php"><strong>HOME</strong></a><strong> |
-             ##########
-             ##########
-             ##########
+             <a href="php1.php">PHP 1 </a> |
+           <a href="php2.php">PHP 2 </a> |
+            <a href="loop.php">LOOP</a> 
             </strong>
         </div>
 		
@@ -79,7 +79,8 @@
 	<hr/>
 
     <div class="header">
-        <div class="title">
+        <div class="title"> 
+            <H2>Logical Operators</H2>
             <!-- ########## ใส่ หัวข้อที่สนใจที่นี่ -->
         </div>
     </div>
@@ -88,9 +89,16 @@
     <div class="content">
 
         <div class="description">
+            <H2>operator1.php (+= และ -=)</H2>
            <!-- ########## ใส่ หัวเรื่องที่สนใจที่นี่ -->
 
-        </div>
+        </div><H3><pre><code>&lt;?php
+ $a = $b = 15;
+ $a += 5;
+ $b -= 5;
+ echo "$a = ".$a."<br>\n";
+ echo "$b = ".$b."<br>\n";
+?&gt;</code></pre></H3>
 
         <!-- ########## ใส่ CODE PHP ที่นี่ -->
 
